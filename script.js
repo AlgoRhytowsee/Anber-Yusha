@@ -7,7 +7,7 @@ async function toggleMusic() {
     if (music.paused) {
         try {
             await music.play();
-            musicBtn.innerHTML = "♫ গান বন্ধ করো";
+            musicBtn.innerHTML = "♫ Turn off music";
         } catch (error) {
             alert("গানটি চালু করা যায়নি। আবার চেষ্টা করো।");
         }
